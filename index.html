@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupika Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  display: flex;
+  background: #eef1f5;
+}
+
+/* LEFT PANEL */
+.left {
+  width: 32%;
+  background: #1e3a4c;
+  color: white;
+  padding: 30px;
+  min-height: 100vh;
+  animation: slideLeft 1s ease;
+}
+
+.left h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.section h2 {
+  font-size: 16px;
+  background: #2c4d60;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.section ul {
+  padding-left: 15px;
+}
+
+.section li {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.right {
+  width: 68%;
+  padding: 30px;
+  animation: fadeIn 1.2s ease;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 16px;
+  background: #e5e7eb;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.small {
+  font-size: 13px;
+  color: gray;
+}
+
+ul {
+  padding-left: 18px;
+  margin-top: 5px;
+}
+
+a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+/* ANIMATIONS */
+@keyframes slideLeft {
+  from {transform: translateX(-100%);}
+  to {transform: translateX(0);}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LEFT SIDE -->
+<div class="left">
+
+<h1>RUPIKA<br>DEVARAPALLI</h1>
+<p>CSE Graduate | AI & Machine Enthusiastic | Problem Solver | Team Collaboration</p>
+
+<div class="section">
+<h2>CONTACT</h2>
+<p>📧 rupikadevarapalli@gmail.com</p>
+<p>📱 6304976722</p>
+<p>📍 Vijayawada</p>
+<p>🔗 <a href="https://linkedin.com/in/rupika-devarapalli-b1a8122b1" target="_blank">LinkedIn</a></p>
+</div>
+
+<div class="section">
+<h2>TECHNICAL SKILLS</h2>
+<ul>
+<li>Python</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>MS Word</li>
+<li>MS Excel</li>
+<li>MS PowerPoint</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>EDUCATION</h2>
+<p class="title">B.Tech CSE - AI (CGPA: 8.77)</p>
+<p class="small">MVR College, Vijayawada (2021–2025)</p>
+
+<p class="title">Intermediate (89.4%)</p>
+<p class="small">APSWRS Jr College, Nuzvid</p>
+
+<p class="title">SSC (95%)</p>
+<p class="small">APSWRS School, Nuzvid</p>
+</div>
+
+<div class="section">
+<h2>STRENGTHS</h2>
+<ul>
+<li>Strong communication & teamwork</li>
+<li>Leadership & creativity</li>
+<li>Problem solving</li>
+</ul>
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+
+<div class="card">
+<h2>CERTIFICATIONS</h2>
+<ul>
+<li>GATE 2026 Qualified - CSE & AI</li>
+<li>Academic Excellence & Debate Certifications</li>
+<li>Anti-Corruption Bureau Recognition</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>INTERNSHIPS</h2>
+
+<p class="title">AI & ML Intern</p>
+<p class="small">ExcelR Edtech Pvt Ltd (Jul–Aug 2024)</p>
+<ul>
+<li>Worked on AI & ML concepts</li>
+<li>Preprocessing & feature engineering</li>
+<li>Data analytics experience</li>
+</ul>
+
+<p class="title">Homely Hub Project</p>
+<p class="small">Project Intern (Feb–Apr 2024)</p>
+<ul>
+<li>Online booking system</li>
+<li>MERN stack implementation</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>KEY ACHIEVEMENTS</h2>
+
+<p class="title">Heart Disease Prediction System</p>
+<p class="small">Python, Flask, Scikit-learn</p>
+<ul>
+<li>85% accuracy (Random Forest)</li>
+<li>Real-time prediction under 2 seconds</li>
+<li>Reduced diagnosis time by 60%</li>
+</ul>
+
+<p class="title">AI Analytics</p>
+<ul>
+<li>Improved speed by 80%</li>
+</ul>
+
+<p class="title">Team Leadership</p>
+<ul>
+<li>Completed project 20% faster</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>SUMMARY</h2>
+<p>
+I am a proactive and detail-oriented Computer Science student specializing in AI with GATE 2026 qualification. 
+I built a real-time Heart Disease Prediction system with 85% accuracy and have strong skills in Machine Learning. 
+I aim to work as an AI/ML Engineer and solve real-world problems.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
